@@ -1,4 +1,4 @@
-# Financial Performance Dashboard (Power BI)
+# Financial Performance BI Dashboard
 
 This repository contains an interactive Power BI financial dashboard built for The Finance Group case study. It covers P&L performance, cash flow, budget variance, and working capital over a 24-month period (January 2023 to December 2024).
 
