@@ -48,12 +48,5 @@ This repository contains an interactive Power BI financial dashboard built for T
 - Product and service mix: Product C generated the highest revenue ($4.91M, 25.10% EBITDA margin), while Service X delivered the strongest operating margin (25.66% on $4.80M). Product A lagged on both volume ($4.53M) and margin (23.10%) and should be reviewed for pricing or cost improvements.
 - Cash flow and working capital: Net cash stayed positive overall (+$688K), peaking in May 2024 (+$55.6K) and tightening in Jan 2024 (+$7.5K). Receivables ageing averaged 28.2 days in East versus 30.0 days in South, so tightening collections in South can free up working capital.
 
-## How to View the Dashboard
 
-1. Open `dashboard/Financial_Dashboard.pbix` in Power BI Desktop.
-2. If prompted for the source file location, select `data/financial_case_study_data.csv` and refresh the dataset.
-3. Read `reports/Financial_Dashboard_Executive_Summary.pdf` for the one-page summary.
 
-## Tools Used
-
-Microsoft Power BI Desktop, DAX, Power Query, JSON theme customization, CSV.
