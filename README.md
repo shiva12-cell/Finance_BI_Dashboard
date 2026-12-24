@@ -6,16 +6,13 @@ This repository contains an interactive Power BI financial dashboard built for T
 
 ```
 .
-├── data/
-│   └── financial_case_study_data.csv                 # 480 monthly records
 ├── dashboard/
 │   ├── Financial_Dashboard.pbix                      # Power BI dashboard file
 │   └── ExecutiveFinanceTheme.json                    # Custom Power BI color theme
+├── data/
+│   └── financial_case_study_data.csv                 # 480 monthly records
 ├── reports/
 │   ├── Financial_Dashboard_Executive_Summary.pdf
-│   └── Financial_Dashboard_Executive_Summary.docx
-├── docs/
-│   └── PowerBI_Case_Study.docx                       # Original case study brief
 └── README.md
 ```
 
